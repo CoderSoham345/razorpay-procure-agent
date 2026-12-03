@@ -1,0 +1,16 @@
+
+.env
+backend/.env
+procurement.db
+backend/procurement.db
+__pycache__/
+.venv/
+node_modules/
+
+.env
+backend/.env
+procurement.db
+backend/procurement.db
+__pycache__/
+.venv/
+node_modules/
